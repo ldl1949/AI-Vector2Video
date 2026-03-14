@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Manim intermediate/cache files
+media/texts/
+media/logs/
+media/videos/partial_movie_files/
+media/images/
+
+# OS
+.DS_Store
+Thumbs.db
+nul
